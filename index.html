@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.2/dist/mindar-image-aframe.prod.js"></script>
+
+<style>
+html, body {
+  margin:0;
+  padding:0;
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+
+a-scene {
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+}
+</style>
+
+</head>
+
+<body>
+
+<a-scene
+mindar-image="imageTargetSrc: targets.mind;"
+embedded
+device-orientation-permission-ui="enabled">
+
+<a-camera position="0 0 0"></a-camera>
+
+<a-entity mindar-image-target="targetIndex: 0">
+
+<a-text
+value="Fortune!"
+color="yellow"
+align="center"
+position="0 0.4 0">
+</a-text>
+
+<a-box
+color="purple"
+depth="0.2"
+height="0.2"
+width="0.2"
+position="0 0 0">
+</a-box>
+
+</a-entity>
+
+</a-scene>
+
+</body>
+</html>
